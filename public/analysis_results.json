@@ -1,0 +1,76 @@
+{
+  "stocks": [
+    {
+      "ticker": "INFY",
+      "name": "Infosys",
+      "currentPrice": 1450.50,
+      "recommendation": "Buy",
+      "score": 78,
+      "peRatio": 24.5,
+      "dividendYield": 1.2,
+      "rsi": 52.3,
+      "ma20": 1442.10,
+      "ma50": 1420.80,
+      "sentiment": 0.65,
+      "treasuryYield": 6.8,
+      "treasuryImpact": 0.15,
+      "cpi": 5.2,
+      "cpiImpact": -0.08,
+      "scoringFactors": [
+        { "factor": "Momentum", "contribution": 15 },
+        { "factor": "Valuation", "contribution": 22 },
+        { "factor": "Growth", "contribution": 18 },
+        { "factor": "Quality", "contribution": 14 },
+        { "factor": "Dividend", "contribution": 9 }
+      ]
+    },
+    {
+      "ticker": "TCS",
+      "name": "Tata Consultancy Services",
+      "currentPrice": 3650.25,
+      "recommendation": "Hold",
+      "score": 65,
+      "peRatio": 19.8,
+      "dividendYield": 1.8,
+      "rsi": 58.2,
+      "ma20": 3640.50,
+      "ma50": 3580.75,
+      "sentiment": 0.42,
+      "treasuryYield": 6.8,
+      "treasuryImpact": 0.10,
+      "cpi": 5.2,
+      "cpiImpact": -0.05,
+      "scoringFactors": [
+        { "factor": "Momentum", "contribution": 12 },
+        { "factor": "Valuation", "contribution": 18 },
+        { "factor": "Growth", "contribution": 15 },
+        { "factor": "Quality", "contribution": 12 },
+        { "factor": "Dividend", "contribution": 8 }
+      ]
+    },
+    {
+      "ticker": "WIPRO",
+      "name": "Wipro",
+      "currentPrice": 425.80,
+      "recommendation": "Sell",
+      "score": 38,
+      "peRatio": 16.2,
+      "dividendYield": 2.1,
+      "rsi": 28.5,
+      "ma20": 438.25,
+      "ma50": 450.10,
+      "sentiment": -0.35,
+      "treasuryYield": 6.8,
+      "treasuryImpact": 0.08,
+      "cpi": 5.2,
+      "cpiImpact": -0.12,
+      "scoringFactors": [
+        { "factor": "Momentum", "contribution": 5 },
+        { "factor": "Valuation", "contribution": 10 },
+        { "factor": "Growth", "contribution": 8 },
+        { "factor": "Quality", "contribution": 9 },
+        { "factor": "Dividend", "contribution": 6 }
+      ]
+    }
+  ]
+}

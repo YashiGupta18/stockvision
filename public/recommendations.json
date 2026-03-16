@@ -1,0 +1,74 @@
+{
+  "recommendations": [
+    {
+      "date": "2026-02-10",
+      "ticker": "INFY",
+      "score": 78,
+      "action": "Buy",
+      "reason": "Strong momentum with RSI in healthy zone"
+    },
+    {
+      "date": "2026-02-09",
+      "ticker": "TCS",
+      "score": 65,
+      "action": "Hold",
+      "reason": "Stable technicals, await breakout"
+    },
+    {
+      "date": "2026-02-08",
+      "ticker": "WIPRO",
+      "score": 38,
+      "action": "Sell",
+      "reason": "Oversold with negative sentiment"
+    },
+    {
+      "date": "2026-02-07",
+      "ticker": "INFY",
+      "score": 75,
+      "action": "Buy",
+      "reason": "MA20 > MA50, bullish crossover"
+    },
+    {
+      "date": "2026-02-05",
+      "ticker": "TCS",
+      "score": 62,
+      "action": "Hold",
+      "reason": "Consolidation phase"
+    },
+    {
+      "date": "2026-02-03",
+      "ticker": "INFY",
+      "score": 72,
+      "action": "Buy",
+      "reason": "P/E attractive, dividend yield positive"
+    },
+    {
+      "date": "2026-02-01",
+      "ticker": "WIPRO",
+      "score": 40,
+      "action": "Sell",
+      "reason": "RSI < 30, bearish signals"
+    },
+    {
+      "date": "2026-01-30",
+      "ticker": "TCS",
+      "score": 64,
+      "action": "Hold",
+      "reason": "Support holding, neutral outlook"
+    },
+    {
+      "date": "2026-01-28",
+      "ticker": "INFY",
+      "score": 70,
+      "action": "Buy",
+      "reason": "Strong fundamentals, good entry point"
+    },
+    {
+      "date": "2026-01-25",
+      "ticker": "WIPRO",
+      "score": 42,
+      "action": "Sell",
+      "reason": "Negative sentiment, weak technicals"
+    }
+  ]
+}

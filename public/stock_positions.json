@@ -1,0 +1,28 @@
+{
+  "positions": [
+    {
+      "ticker": "INFY",
+      "buyPrice": 1320.50,
+      "currentPrice": 1450.50,
+      "quantity": 10,
+      "buyDate": "2025-09-15",
+      "status": "profit"
+    },
+    {
+      "ticker": "TCS",
+      "buyPrice": 3750.00,
+      "currentPrice": 3650.25,
+      "quantity": 5,
+      "buyDate": "2025-10-22",
+      "status": "loss"
+    },
+    {
+      "ticker": "WIPRO",
+      "buyPrice": 475.80,
+      "currentPrice": 425.80,
+      "quantity": 20,
+      "buyDate": "2025-11-10",
+      "status": "loss"
+    }
+  ]
+}
